@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This extension is no longer maintained by Grafana Labs.** You're welcome to fork it and continue its development under your own namespace.
+
 **xk6-cognito-srp**
 An example module for https://k6.io/ to get a cognito access token using USER_SRP_AUTH flow.
 
