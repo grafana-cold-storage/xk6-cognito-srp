@@ -1,3 +1,5 @@
+> [!IMPORTANT]
+> **This fork is no longer maintained by Grafana Labs.**
 
 **Fork of the repository https://github.com/OS-jyothikaspa/xk6-cognito-srp for review.**
 
